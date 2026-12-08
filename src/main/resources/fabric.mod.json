@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "echttag",
+  "version": "${version}",
+  "name": "Echt Tag",
+  "description": "Zeigt ein grünes [ECHT] hinter dem Namen von Conner_tnw.",
+  "license": "MIT",
+  "environment": "client",
+  "mixins": ["echttag.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "1.21.11",
+    "java": ">=21"
+  }
+}

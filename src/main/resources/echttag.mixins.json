@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "de.echttag.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["EntityRendererMixin", "PlayerTabOverlayMixin", "ChatComponentMixin"],
+  "injectors": { "defaultRequire": 1 }
+}
